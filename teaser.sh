@@ -1,0 +1,1 @@
+ffmpeg -nostdin -v error -y -i teaser.mp4 -i shortmix.wav -c:v copy -af volume=-1.72dB -c:a aac -b:a 256k -movflags +faststart -metadata title="The Last Train • Teaser" The_Last_Train_Two_Beats_Teaser.mp4

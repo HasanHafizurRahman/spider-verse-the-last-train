@@ -1,0 +1,22 @@
+# Python virtual environment & bytecode
+.venv/
+__pycache__/
+*.py[cod]
+
+# Build artifacts & compiled libraries
+*.so
+*.dll
+*.o
+*.zip
+
+# Intermediate & rendered video/audio outputs
+segments/
+still/
+*.mp4
+*.wav
+stream.txt
+reel.txt
+cast.png
+key.png
+opening.png
+portrait.png

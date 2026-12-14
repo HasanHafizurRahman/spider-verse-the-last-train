@@ -1,0 +1,5 @@
+set -e
+EXTRA=""
+case "$(uname -s)" in MINGW*|MSYS*|CYGWIN*) EXTRA="-static -static-libgcc -static-libstdc++ -Wl,--export-all-symbols" ;; esac
+g++ -std=c++17 -ffast-math -O3 -fPIC -shared -march=native $EXTRA prism.cpp -o new.so && mv new.so prism.so
+g++ -std=c++17 -ffast-math -O3 -fPIC -shared -march=native $EXTRA screen.cpp -o proof.so && mv proof.so screen.so
